@@ -1,6 +1,6 @@
 # CMP413 Microprocessors Lab
 
-80286 assembly programs for the DIGIAC 2000 PAT board (Applications Module), written for the CMP413 Microprocessors Lab at Hacettepe University. All programs were written and tested with [workbench86](https://natozenbilek.github.io/workbench86/).
+80286 assembly programs for the DIGIAC 2000 PAT board (Applications Module), written for the CMP413 Microprocessors Lab at Hacettepe University. The assembly programs (A3 to A9) were written and tested with [workbench86](https://natozenbilek.github.io/workbench86/).
 
 | Folder | Program |
 | --- | --- |
@@ -10,6 +10,7 @@
 | [A7](A7/a7.asm) | Keypad organ: keys 1 to F play 15 notes on the piezo, each 300 ms |
 | [A8](A8/a8.asm) | 8259 interrupts: the display shows `NO INT`, `IR0 INT` or `IR1 INT` |
 | [A9](A9/a9.asm) | Motor speed from the potentiometer, revolutions per second measured with MUART Timer 1 |
+| [A10](A10) | CG-8: an 8-bit processor in Verilog, single-cycle and multi-cycle (simulation only, not for the PAT board) |
 
 ## Running on the board
 
